@@ -1,0 +1,9 @@
+Hey everyone,
+
+If you like my VSCode theme and are wondering what it is, it is called Lucy. You can find it here:
+
+https://vscodethemes.com/e/juliettepretot.lucy-vscode/lucy?language=javascript
+
+
+Happy coding!
+Mosh
